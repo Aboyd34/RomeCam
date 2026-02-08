@@ -1,0 +1,14 @@
+
+{
+  "appId": "com.romecam.pro",
+  "appName": "Rome Cam",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true
+  }
+}

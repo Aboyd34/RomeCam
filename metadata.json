@@ -1,0 +1,9 @@
+{
+  "name": "Rome Cam",
+  "description": "Next-gen AI Camera Pro with Neural Stacking and Real-time Voice Assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
